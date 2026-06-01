@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/zmk-config-card",
+    "generatedAt":  "2026-06-01T06:12:07.1805708Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  22188,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "cd9b0f5cc827737135b9b34db49ce4d50b143973",
+                     "path":  ".repo-intel/branches/remote-origin/master__cd9b0f5cc827/repo-map-full.json",
+                     "bytes":  19030
+                 }
+             ]
+}
